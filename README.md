@@ -1,12 +1,20 @@
-# Number Guessing Game
+# Python Projects Collection
 
-A fun and interactive command-line number guessing game written in Python.
+A collection of fun and interactive Python command-line tools.
 
-## Description
+---
+
+## Projects
+
+### 1. Number Guessing Game
+
+A fun and interactive command-line number guessing game.
+
+#### Description
 
 Try to guess the secret number within a limited number of attempts! The game will give you hints after each guess to help you find the correct number.
 
-## Features
+#### Features
 
 - **Multiple Difficulty Levels**: Choose from Easy, Medium, Hard, or Expert
 - **Smart Hints**: Get feedback on whether your guess is too high or low
@@ -14,11 +22,7 @@ Try to guess the secret number within a limited number of attempts! The game wil
 - **Guess History**: See all your previous guesses
 - **Replay Option**: Play multiple rounds without restarting
 
-## Requirements
-
-- Python 3.6 or higher
-
-## How to Play
+#### How to Play
 
 1. **Run the game**:
    ```bash
@@ -36,67 +40,91 @@ Try to guess the secret number within a limited number of attempts! The game wil
    - The game will tell you if your guess is too high or too low
    - Use the hints to narrow down the correct number
 
-4. **Win or lose**:
-   - Win by guessing the correct number within the attempt limit
-   - If you run out of attempts, the secret number will be revealed
-
-5. **Play again**:
-   - After each game, choose whether to play again
-
-## Game Tips
+#### Game Tips
 
 - Start with a middle value to quickly narrow down the range
 - Pay attention to the proximity hints ("very close" or "getting warmer")
 - Keep track of your previous guesses to avoid repeating them
 - Use a binary search strategy for optimal guessing
 
-## Example Gameplay
+---
 
-```
-==================================================
-  NUMBER GUESSING GAME
-==================================================
+### 2. Cat Image Generator
 
-🎯 Choose Difficulty Level:
-1. Easy   (1-50, 15 attempts)
-2. Medium (1-100, 10 attempts)
-3. Hard   (1-200, 8 attempts)
-4. Expert (1-500, 10 attempts)
+Generate custom cat images using AI models from Replicate.
 
-Enter your choice (1-4): 2
+#### Description
 
-==================================================
-🎮 Welcome to the Number Guessing Game! 🎮
-==================================================
+Create unique, AI-generated cat images from text descriptions using Replicate's Stable Diffusion XL model.
 
-I'm thinking of a number between 1 and 100.
-You have 10 attempts to guess it!
+#### Features
 
-==================================================
+- **AI-Powered Generation**: Uses state-of-the-art Stable Diffusion XL model
+- **Custom Prompts**: Describe the cat image you want to create
+- **High Quality**: Generates 1024x1024 pixel images
+- **Easy to Use**: Simple command-line interface
+- **Image Download**: Automatically saves the generated image locally
 
-Attempt 1/10 - Enter your guess: 50
-📈 Too low!
+#### Requirements
 
-Attempt 2/10 - Enter your guess: 75
-📉 Too high!
-Your previous guesses: [50]
+- Python 3.6 or higher
+- Replicate API token (free account available at https://replicate.com)
+- Internet connection
 
-Attempt 3/10 - Enter your guess: 63
-📈 Too low, getting warmer!
-Your previous guesses: [50, 75]
+#### Setup
 
-Attempt 4/10 - Enter your guess: 69
-📈 Too low, but you're very close!
-Your previous guesses: [50, 63, 75]
+1. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Attempt 5/10 - Enter your guess: 72
+2. **Get your Replicate API token**:
+   - Sign up at https://replicate.com
+   - Get your API token from https://replicate.com/account/api-tokens
 
-==================================================
-🎉 Congratulations! You won! 🎉
-==================================================
-You guessed the number 72 in 5 attempts!
-Your guesses: [50, 75, 63, 69, 72]
-==================================================
+3. **Set the environment variable**:
+   ```bash
+   export REPLICATE_API_TOKEN='your-token-here'
+   ```
+
+#### How to Use
+
+1. **Run with default prompt**:
+   ```bash
+   python3 generate_cat.py
+   ```
+
+2. **Run with custom prompt**:
+   ```bash
+   python3 generate_cat.py "a majestic black cat with green eyes sitting on a throne"
+   ```
+
+3. **Interactive mode**:
+   - Run without arguments and enter your custom prompt when prompted
+
+#### Example Prompts
+
+- "a fluffy orange tabby cat sitting on a windowsill"
+- "a majestic black cat with green eyes"
+- "a playful kitten chasing a ball of yarn"
+- "a sophisticated cat wearing a monocle and top hat"
+- "a sleeping white persian cat on a velvet cushion"
+
+#### Output
+
+The generated image will be saved as `cat_image.png` in the current directory.
+
+---
+
+## General Requirements
+
+- Python 3.6 or higher
+
+## Installation
+
+```bash
+# Install dependencies
+pip install -r requirements.txt
 ```
 
 ## License
@@ -105,11 +133,6 @@ This is a simple educational project and is free to use and modify.
 
 ## Contributing
 
-Feel free to fork this project and add your own features, such as:
-- Score tracking
-- Leaderboards
-- Time-based challenges
-- Multiplayer mode
-- Custom difficulty settings
+Feel free to fork this project and add your own features!
 
-Enjoy the game!
+Enjoy!
